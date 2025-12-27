@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Banner</title>
+
+    <style>
+      .video-banner {
+        overflow: hidden;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center; /* Center horizontally */
+        align-items: center; /* Center vertically */
+      }
+
+      .video-banner video {
+        height: 200px; /* កំណត់ទំហំវីដេអូ */
+        object-fit: cover; /* Cover ស្អាត */
+      }
+      .text.a {
+        margin-top: 20px;
+        text-align: center;
+        position: fixed;
+      }
+      .menu-bar {
+        display: flex;
+        justify-content: center; /* ដាក់កណ្ដាល */
+        gap: 10px; /* ចន្លោះចន្លាយ */
+        padding: 15px;
+        background: #0e2c57; /* header color */
+      }
+
+      .menu-bar .text a {
+        display: block;
+        padding: 10px 80px;
+        color: #0e2c57;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+        width: 120px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .menu-bar .text a:hover {
+        background: #2563eb;
+        color: white;
+      }
+      h1 {
+        background-color: RED;
+        width: 350px;
+      }
+      .h1_2 {
+        background-color: YELLOW;
+        width: 350px;
+      }
+      li {
+        margin-top: 10px;
+        font-size: 20px;
+      }
+      #img-Groyps {
+        display: flex; /* អោយកូនរៀបជាជួរដេក */
+        justify-content: center;
+        gap: 10px;
+        margin-top: 0px;
+      }
+
+      .img_Group img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Video Banner -->
+    <div class="video-banner">
+      <video autoplay loop muted playsinline>
+        <source src="background.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <br />
+    <div class="menu-bar">
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">HOME</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">SUBJECK</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">SERVICE</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">DOWNLOAD</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="User_personal_information.html">login</a>
+      </div>
+    </div>
+    <br />
+    <h1>COMPUTER FOUNDA</h1>
+    <ul>
+      <li>English & khmer unucode typing</li>
+      <li>English & khmer unucode typing</li>
+      <li>English & khmer unucode typing</li>
+    </ul>
+    <div id="img-Groyps">
+      <div class="img_Group">
+        <img src="1.jpg" alt="1" />
+      </div>
+      <div class="img_Group">
+        <img src="1.jpg" alt="1" />
+      </div>
+      <div class="img_Group">
+        <img src="1.jpg" alt="1" />
+      </div>
+    </div>
+    <h1 class="h1_2">COMPUTER FOUNDA</h1>
+    <ul>
+      <li>English & khmer unucode typing</li>
+      <li>English & khmer unucode typing</li>
+      <li>English & khmer unucode typing</li>
+    </ul>
+  </body>
+</html>

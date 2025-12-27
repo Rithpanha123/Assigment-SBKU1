@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .lo {
+        width: 100%;
+      }
+      body {
+        background-color: rgb(214, 214, 212);
+      }
+      .Bk {
+        width: 300px;
+        background-color: rgb(97, 199, 175);
+        border-radius: 10px;
+      }
+      #text_back {
+        background-color: aqua;
+        width: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <a id="text_back" href="User_personal_information.html">back</a>
+    <center>
+      <form class="form">
+        <fieldset class="Bk">
+          <legend>User_Pernonal_Information</legend>
+          <label for="name">Enter your full name</label><br />
+          <input type="text" class="lo" /><br />
+          <label for="name">Enter Your Email</label><br />
+          <input type="email" class="lo" /><br />
+          <label for="name">Enter your Password</label>
+          <input type="password" class="lo" /><br />
+          <label for="name">Comfirm your Password</label>
+          <input type="password" class="lo" /><br />
+          <label for="">Enter your gender</label><br />
+          <input type="radio" />
+          <label for="">Male</label>
+          <input type="radio" />
+          <label for="">Female</label>
+          <input type="radio" />
+          <label for="">Others</label><br />
+          <label for="">Enter your Date of Birth</label><br />
+          <input type="date" class="lo" /><br />
+          <label for="">Enter your address</label><br />
+          <div class="test">
+            <label for="txtComment"></label>
+            <textarea
+              class="lo"
+              name="Comment"
+              id="txtComment"
+              rows="5"
+              cols="20"
+              placeholder=""
+            ></textarea>
+          </div>
+          <input type="submit" value="submit" />
+        </fieldset>
+      </form>
+    </center>
+  </body>
+</html>

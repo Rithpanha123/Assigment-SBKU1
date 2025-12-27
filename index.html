@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Banner</title>
+
+    <style>
+      .video-banner {
+        overflow: hidden;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center; /* Center horizontally */
+        align-items: center; /* Center vertically */
+      }
+
+      .video-banner video {
+        height: 200px; /* កំណត់ទំហំវីដេអូ */
+        object-fit: cover; /* Cover ស្អាត */
+      }
+      .text.a {
+        margin-top: 20px;
+        text-align: center;
+        position: fixed;
+      }
+      .menu-bar {
+        display: flex;
+        justify-content: center; /* ដាក់កណ្ដាល */
+        gap: 10px; /* ចន្លោះចន្លាយ */
+        padding: 15px;
+        background: #0e2c57; /* header color */
+      }
+
+      .menu-bar .text a {
+        display: block;
+        padding: 10px 80px;
+        color: #0e2c57;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .menu-bar .text a:hover {
+        background: #2563eb;
+        color: white;
+      }
+      .img_sd {
+        display: flex;
+        justify-content: center;
+        gap: 20px; /* ចន្លោះរូប */
+      }
+
+      .img_sd img {
+        width: 750px; /* កំណត់ទំហំស្មើគ្នា */
+        object-fit: cover; /* រូបស្អាតមិនខូចស៊ែ */
+        border-radius: 10px; /* ចង់មូលក៏បាន optional */
+      }
+      #color {
+        color: rgb(0, 59, 111);
+        padding: 25px;
+      }
+      #footer {
+        background-color: #0e2c57;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Video Banner -->
+    <div class="video-banner">
+      <video autoplay loop muted playsinline>
+        <source src="background.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <br />
+    <div class="menu-bar">
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">HOME</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">SUBJECK</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">SERVICE</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="#">DOWNLOAD</a>
+      </div>
+      <div style="background-color: rgb(251, 251, 251)" class="text">
+        <a href="User_personal_information.html">login</a>
+      </div>
+    </div>
+    <br />
+
+    <div class="img_sd">
+      <img width="1200px" src="photo_1_2025-11-28_22-54-01.jpg" alt="" />
+      <img width="1200px" src="photo_2_2025-11-28_22-54-01.jpg" alt="" />
+    </div>
+    <br />
+
+    <div class="menu-bar">
+      <div style="background-color: aquamarine" class="text">
+        <a href="#">HOME</a>
+      </div>
+      <div style="background-color: rgb(228, 136, 217)" class="text">
+        <a href="#">SUBJECK</a>
+      </div>
+      <div style="background-color: rgb(240, 225, 90)" class="text">
+        <a href="#">SERVICE</a>
+      </div>
+    </div>
+    <footer>
+      <table id="color" style="background-color: #ffffff" width="100%">
+        <tr>
+          <!-- Column 1 -->
+          <td valign="top" align="left">
+            <p>💠java</p>
+            <p>💠html</p>
+            <p>💠html</p>
+          </td>
+
+          <!-- Column 2 -->
+          <td valign="top" align="center">
+            <p>A.java</p>
+            <p>B.html</p>
+            <p>C.html</p>
+          </td>
+
+          <!-- Column 3 -->
+          <td valign="top" align="right">
+            <p>III.java</p>
+            <p>IV.html</p>
+            <p>V.html</p>
+          </td>
+        </tr>
+      </table>
+    </footer>
+    <p id="footter_sm" style="text-align: center">
+      &copy; 2024 Video Banner. All rights reserved.
+    </p>
+  </body>
+</html>
