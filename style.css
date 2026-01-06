@@ -1,0 +1,71 @@
+.video-banner {
+  overflow: hidden;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+}
+
+.video-banner video {
+  height: 200px; /* កំណត់ទំហំវីដេអូ */
+  object-fit: cover; /* Cover ស្អាត */
+}
+.text.a {
+  margin-top: 20px;
+  text-align: center;
+  position: fixed;
+}
+.menu-bar {
+  display: flex;
+  justify-content: center; /* ដាក់កណ្ដាល */
+  gap: 10px; /* ចន្លោះចន្លាយ */
+  padding: 15px;
+  background: #0e2c57; /* header color */
+}
+
+.menu-bar .text a {
+  display: block;
+  padding: 10px 80px;
+  color: #0e2c57;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu-bar .text a:hover {
+  background: #2563eb;
+  color: white;
+}
+.img_sd {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* ចន្លោះរូប */
+}
+
+.img_sd img {
+  width: 750px; /* កំណត់ទំហំស្មើគ្នា */
+  object-fit: cover; /* រូបស្អាតមិនខូចស៊ែ */
+  border-radius: 10px; /* ចង់មូលក៏បាន optional */
+}
+#color {
+  color: rgb(0, 59, 111);
+  padding: 25px;
+}
+#footer {
+  background-color: #0e2c57;
+}
+#img-Groyps {
+  display: flex; /* អោយកូនរៀបជាជួរដេក */
+  justify-content: center;
+  gap: 10px;
+  margin-top: 0px;
+}
+
+.img_Group img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
